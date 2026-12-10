@@ -58,5 +58,5 @@ end
 
 # Render will provide PostgreSQL through DATABASE_URL in production.
 group :production do
-  gem "pg", "~> 1.6"
+  gem "pg", "~> 1.7"
 end
